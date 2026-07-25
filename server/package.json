@@ -1,0 +1,9 @@
+{
+  "name": "heronsgleniac-server",
+  "version": "1.0.0",
+  "description": "Herons Gleniac score sync API",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

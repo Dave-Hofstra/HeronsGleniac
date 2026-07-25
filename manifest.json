@@ -1,0 +1,22 @@
+{
+  "name": "Herons Gleniac",
+  "short_name": "Herons Gleniac",
+  "description": "3D endless runner through Florida subdivisions in a golf cart.",
+  "start_url": "/HeronsGleniac/",
+  "display": "standalone",
+  "background_color": "#0a2a4a",
+  "theme_color": "#f0c040",
+  "icons": [
+    {
+      "src": "/HeronsGleniac/heronsgleniac-icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/HeronsGleniac/heronsgleniac-icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ]
+}
